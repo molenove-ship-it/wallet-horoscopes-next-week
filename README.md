@@ -1,0 +1,3 @@
+# Wallet Horoscopes for Next Week
+
+make.fun bounty entry: https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969
